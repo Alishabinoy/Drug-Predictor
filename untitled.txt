@@ -1,0 +1,17 @@
+save model
+change to api ( create an end point )
+create an interface using api
+
+to create an end point we need a framework
+
+api
+http methods
+- get, post, put/patch, delete
+
+get - retrieve data
+post - create data
+put/patch - data update
+delete - delete data
+
+
+
